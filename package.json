@@ -1,0 +1,37 @@
+{
+  "name": "vue-reactive-model",
+  "version": "0.1.0",
+  "description": "Declarative, instantiable reactive models for Vue",
+  "type": "module",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepublishOnly": "npm test",
+    "test": "bun run test:runtime && bun run test:types",
+    "test:runtime": "bun test test/model.test.js",
+    "test:types": "bunx --package typescript tsc -p tsconfig.test.json"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "vue": "^3.5.0"
+  },
+  "keywords": [
+    "vue",
+    "reactivity",
+    "model",
+    "state"
+  ],
+  "license": "MIT"
+}
