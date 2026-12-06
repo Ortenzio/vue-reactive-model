@@ -4,6 +4,7 @@
 - Composable's instance semantics.
 - Vue's reactivity.
 - Zero build steps.
+- **~300 bytes** gzipped (excluding Vue)
 
 Declarative, instantiable reactive models for Vue. State, getters and actions without global stores or component instances.
 
