@@ -1,6 +1,6 @@
 {
   "name": "vue-reactive-model",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Declarative, instantiable reactive models for Vue",
   "type": "module",
   "types": "./src/index.d.ts",
@@ -33,5 +33,17 @@
     "model",
     "state"
   ],
+  "author": {
+    "name": "Nicholas Ortenzio",
+    "email": "nicholas.ortenzio@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ortenzio/vue-reactive-model.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ortenzio/vue-reactive-model/issues"
+  },
+  "homepage": "https://github.com/Ortenzio/vue-reactive-model#readme",
   "license": "MIT"
 }
